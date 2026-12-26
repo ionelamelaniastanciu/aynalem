@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Aynalem Software</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="icon" type="image/x-icon" href="/images/icon_site.png">
+</head>
+
+<body>
+
+    <div class="content_banner">
+        <%- include('special_banner_aynalem') %>
+    </div>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+
+    <div class="contact_content">
+
+        <div class="content_info_phone">
+            <img class="smartphone_contact" src="/images/smartphone.png" alt="Mobil Aynalem" />
+            <p class="phone_number"><b>Ne puteti contacta oricand la numarul de telefon <a
+                        href="tel:+40763104561">+40763104561</a></b></p>
+            <a class="whatsapp_cont" href="whatsapp://send?phone=40763104561&text=Hello! I want a collaboration">
+                <img class="whatsapp" src="/images/whatsapp.png" alt="WhatsApp Aynalem" />
+            </a>
+        </div>
+    </div>
+
+
+
+    <div class="contact_content">
+
+        <div class="content_info_bk">
+            <div class="elements" id="elem_1">
+                <img src="/images/public-relation.png" id="img_share1" />
+            </div>
+        </div>
+
+        <div class="elements" id="elem_2">
+            <div class="client_info_req">
+                <form id="form_client_info_req" action="/contact_aynalem" method="POST" autocomplete="on">
+
+                    <div>
+                        <p id="title_form"><b>CONTACTEAZA-NE</b></p>
+                    </div>
+
+                    <label for="email_client">
+                        <p class="descriptor">Email </p>
+                    </label>
+
+                    <input type="email" id="email_client" name="email_client" maxlength="58" autocomplete="email"
+                        required>
+                    <br><br>
+
+                    <label for="phone_client">
+                        <p class="descriptor">Telefon</p>
+                    </label>
+
+                    <input type="phone" id="phone_client" name="phone_client" maxlength="58" autocomplete="phone">
+                    <br><br>
+
+                    <div id="msg_client">
+                        <p class="descriptor"><b>Scrie mesajul tau</b></p>
+                    </div>
+
+                    <textarea type="text" id="client_msg" name="client_msg" rows="10" cols="30"
+                        required>Hello! I want to collaborate</textarea>
+
+                    <br><br>
+                    <input class="submit_form" id="submit_msg" type="submit" value="Trimite">
+                </form>
+            </div>
+        </div>
+        <div class="content_info_bk">
+            <div class="elements" id="elem_3">
+                <img src="/images/feedback.png" id="img_share2" />
+            </div>
+        </div>
+
+    </div>
+
+    <br>
+    <br>
+    <br>
+
+    <div class="contact_content">
+        <div class="content_info_email">
+            <a href="mailto:melania_aynalem@zohomail.eu">
+                <img class="email_photo" src="/images/email.png" alt="email_photo_aynalem" />
+            </a>
+            <p class="email_adress"> Email: <b>melania_aynalem@zohomail.eu</b></p>
+        </div>
+    </div>
+
+
+    <br>
+    <br>
+    <br>
+
+    <div class="announce">
+        If you consider that these projects have financial potential, contact me. I can offer you a presentation.
+    </div>
+
+    <footer>
+        <%- include ('special_footer_aynalem') %>
+    </footer>
+
+
+</body>
+
+
+</html>
