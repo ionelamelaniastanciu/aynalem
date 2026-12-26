@@ -4,7 +4,7 @@ Aynalem Website
 This is my website presentation.
 
 Technologies:
-- Javascript, HTML, CSS to create the frontend features 
+- EJS, Javascript, HTML, CSS to create the frontend features 
 - NodeJS for the part of the server 
 - Cassandra database
 
@@ -21,3 +21,4 @@ CREATE TABLE IF NOT EXISTS aynalem.contact_messages(
     PRIMARY KEY (id)
 );
 
+*** The next commit will contain a cookie for GDPR consent.
